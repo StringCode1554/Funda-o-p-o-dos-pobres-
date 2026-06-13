@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -52,37 +52,67 @@
 }
 
 :root {
-  --background: 0 0% 100%;            /* pure white */
-  --foreground: 218 55% 14%;          /* deep navy */
+  /* Light blue background, dark navy text */
+  --background: 214 60% 97%;       /* #EEF4FB — very light blue */
+  --foreground: 218 60% 16%;       /* #0E2340 — deep navy */
 
   --card: 0 0% 100%;
-  --card-foreground: 218 55% 14%;
-  --card-border: 216 20% 90%;
+  --card-foreground: 218 60% 16%;
+  --card-border: 213 40% 88%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 218 55% 14%;
-  --popover-border: 216 20% 90%;
+  --popover-foreground: 218 60% 16%;
+  --popover-border: 213 40% 88%;
 
-  --primary: 216 72% 28%;             /* #1A4080 — deep institutional blue */
+  --primary: 215 70% 32%;          /* #1A4B8C — strong deep blue */
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 60% 52%;           /* #4286C4 — medium blue */
+  --secondary: 210 65% 55%;        /* #4A90D9 — medium/light blue */
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 216 25% 95%;
-  --muted-foreground: 218 20% 48%;
+  --muted: 213 35% 92%;            /* very light blue-grey */
+  --muted-foreground: 215 25% 45%;
 
-  --accent: 210 60% 52%;
+  --accent: 199 80% 45%;           /* #0EA5C9 — cyan-blue accent */
   --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 216 18% 88%;
-  --input: 216 18% 88%;
-  --ring: 216 72% 28%;
+  --border: 213 35% 85%;
+  --input: 213 35% 85%;
+  --ring: 215 70% 32%;
 
-  --radius: 0.5rem;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 218 65% 10%;
+  --foreground: 214 60% 95%;
+
+  --card: 218 55% 14%;
+  --card-foreground: 214 60% 95%;
+  --card-border: 218 40% 20%;
+
+  --popover: 218 55% 14%;
+  --popover-foreground: 214 60% 95%;
+  --popover-border: 218 40% 20%;
+
+  --primary: 210 80% 55%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 210 65% 45%;
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 218 40% 20%;
+  --muted-foreground: 213 25% 65%;
+
+  --accent: 199 80% 45%;
+  --accent-foreground: 0 0% 100%;
+
+  --border: 218 40% 20%;
+  --input: 218 40% 20%;
+  --ring: 210 80% 55%;
 }
 
 @layer base {
@@ -90,6 +120,9 @@
     @apply border-border;
   }
   body {
-    @apply font-sans antialiased bg-background text-foreground;
+    @apply font-sans antialiased bg-background text-foreground selection:bg-primary/20 selection:text-primary;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight text-foreground;
   }
 }
