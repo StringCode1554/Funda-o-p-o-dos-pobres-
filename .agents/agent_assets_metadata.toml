@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "9K2GUbGoH8ftSYChWM1bJ"
+uri = "file://artifacts/pao-dos-pobres/public/images/hero.png"
+type = "image"
+title = "Children playing warm institution"
+
+[[generated]]
+id = "eFb_w48AEljGI6La1KKyg"
+uri = "file://artifacts/pao-dos-pobres/public/images/about-hero.png"
+type = "image"
+title = "Historical warm institution scene"
+
+[[generated]]
+id = "jAecup3r9z-VkDVFr6B8o"
+uri = "file://artifacts/pao-dos-pobres/public/images/programs.png"
+type = "image"
+title = "Teenagers learning in workshop"
