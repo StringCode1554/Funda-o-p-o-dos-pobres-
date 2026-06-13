@@ -43,7 +43,7 @@ export default function Navbar() {
             <span className="flex items-center gap-2.5 pl-2 pr-4 cursor-pointer border-r border-blue-100 mr-1">
               <LogoPdP />
               <span className="font-serif font-bold text-sm text-foreground leading-tight whitespace-nowrap">
-                Pão dos<br/>Pobres
+                Fundação<br/>Pão dos Pobres
               </span>
             </span>
           </Link>
@@ -90,7 +90,7 @@ export default function Navbar() {
             <span className="flex items-center gap-2.5 cursor-pointer">
               <LogoPdP />
               <span className="font-serif font-bold text-sm text-foreground leading-tight">
-                Pão dos Pobres
+                Fundação Pão dos Pobres
               </span>
             </span>
           </Link>
