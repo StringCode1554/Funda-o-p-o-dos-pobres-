@@ -1,17 +1,6 @@
 import { Link } from "wouter";
 import { Facebook, Linkedin, MapPin, Phone, Mail } from "lucide-react";
-
-function LogoPdP() {
-  return (
-    <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="18" cy="18" r="17" fill="#1A4B8C" stroke="#4A90D9" strokeWidth="1.2"/>
-      <path d="M18 7C18 7 10 12.5 10 19.5C10 23.6 13.6 27 18 27C22.4 27 26 23.6 26 19.5C26 12.5 18 7 18 7Z" fill="#4A90D9" opacity="0.6"/>
-      <path d="M18 11C18 11 13 15.5 13 20C13 22.8 15.2 25 18 25C20.8 25 23 22.8 23 20C23 15.5 18 11 18 11Z" fill="white" opacity="0.9"/>
-      <path d="M18 16C18 16 15.5 18.5 15.5 20.5C15.5 21.9 16.6 23 18 23C19.4 23 20.5 21.9 20.5 20.5C20.5 18.5 18 16 18 16Z" fill="#1A4B8C"/>
-      <path d="M14 10L22 10" stroke="#4A90D9" strokeWidth="1.5" strokeLinecap="round"/>
-    </svg>
-  );
-}
+import logoImg from "@assets/paodospobres_logo_nobg.png";
 
 export default function Footer() {
   return (
@@ -21,7 +10,9 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2 space-y-4 md:space-y-6">
             <div className="flex items-center gap-3">
-              <LogoPdP />
+              <div className="w-10 h-10 rounded-full overflow-hidden bg-white/10 ring-2 ring-secondary/30 shrink-0 flex items-center justify-center">
+                <img src={logoImg} alt="Logo Pão dos Pobres" className="w-full h-full object-contain p-0.5" />
+              </div>
               <h3 className="text-lg md:text-xl font-serif font-bold text-secondary">Fundação O Pão dos Pobres</h3>
             </div>
             <p className="text-background/70 text-xs md:text-sm leading-relaxed max-w-md">

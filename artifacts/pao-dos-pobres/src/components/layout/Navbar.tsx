@@ -3,16 +3,20 @@ import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart, Menu, X } from "lucide-react";
 import { useState } from "react";
+import logoImg from "@assets/paodospobres_logo_nobg.png";
 
-function LogoPdP() {
+function LogoPdP({ size = 36 }: { size?: number }) {
   return (
-    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Pão dos Pobres">
-      <circle cx="18" cy="18" r="17" fill="#1A4B8C" stroke="#4A90D9" strokeWidth="1.2"/>
-      <path d="M18 7C18 7 10 12.5 10 19.5C10 23.6 13.6 27 18 27C22.4 27 26 23.6 26 19.5C26 12.5 18 7 18 7Z" fill="#4A90D9" opacity="0.6"/>
-      <path d="M18 11C18 11 13 15.5 13 20C13 22.8 15.2 25 18 25C20.8 25 23 22.8 23 20C23 15.5 18 11 18 11Z" fill="white" opacity="0.9"/>
-      <path d="M18 16C18 16 15.5 18.5 15.5 20.5C15.5 21.9 16.6 23 18 23C19.4 23 20.5 21.9 20.5 20.5C20.5 18.5 18 16 18 16Z" fill="#1A4B8C"/>
-      <path d="M14 10L22 10" stroke="#4A90D9" strokeWidth="1.5" strokeLinecap="round"/>
-    </svg>
+    <div
+      style={{ width: size, height: size }}
+      className="rounded-full overflow-hidden bg-foreground flex items-center justify-center shrink-0 ring-2 ring-primary/30"
+    >
+      <img
+        src={logoImg}
+        alt="Logo Pão dos Pobres"
+        className="w-full h-full object-contain p-0.5"
+      />
+    </div>
   );
 }
 
